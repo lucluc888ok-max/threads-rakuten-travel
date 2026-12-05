@@ -42,7 +42,8 @@
 - [ ] **楽天アフィリエイトの「サイト情報」に Threads アカウントのURLを登録する**（規約。マニュアルには記載なし）
 - [ ] 競合アカウントの投稿をあと2〜3アカウント分スクショする（伸びている投稿と伸びていない投稿の両方）
 - [ ] 宿クーポン一覧（宿クーポン → 首都圏 → 割引額が高い順）をスクショして送る → 最初の投稿づくりへ
-- [ ] Muse に `prompts/muse/00_capability_check.md` を貼り、返答を Claude Code に送る（`docs/muse_workflow.md`）
+- [x] Muse に `prompts/muse/00_capability_check.md` を貼り、返答を Claude Code に送る（12/5。投稿まで可と確認 → `docs/muse_workflow.md`）
+- [ ] Muse に `prompts/muse/10_coupon_research.md` を貼る → 最初の投稿づくりへ（スクショの代わり）
 - [ ] （任意）楽天APIのキーを環境設定に入れる（README「初期設定」）。ホテル情報の確認が楽になる
 
 ### Claude
@@ -147,7 +148,7 @@
 | `docs/competitor_posts.md` | 競合投稿の分析 |
 | `rules/threads_style.md` | 投稿文のルール |
 | `rules/voice.md` | 口調ルール（キャラクター・語尾・絵文字・使わない言葉） |
-| `docs/muse_workflow.md` | Claude Code・Muse・あなたの分担（案） |
+| `docs/muse_workflow.md` | Claude Code・Muse・あなたの分担と投稿の流れ |
 | `prompts/muse/` | Muse への依頼文 |
 | `exchange/from_muse/` | Muse の返答の保存先 |
 | `assets/profile/` | プロフィールアイコン |
