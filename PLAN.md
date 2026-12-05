@@ -43,7 +43,7 @@
 - [ ] 競合アカウントの投稿をあと2〜3アカウント分スクショする（伸びている投稿と伸びていない投稿の両方）
 - [ ] 宿クーポン一覧（宿クーポン → 首都圏 → 割引額が高い順）をスクショして送る → 最初の投稿づくりへ
 - [x] Muse に `prompts/muse/00_capability_check.md` を貼り、返答を Claude Code に送る（12/5。投稿まで可と確認 → `docs/muse_workflow.md`）
-- [ ] Muse に `prompts/muse/10_coupon_research.md` を貼る → 最初の投稿づくりへ（スクショの代わり）
+- [ ] Muse に「MUSE.md に従って、exchange/to_muse の未着手の依頼をやって」と頼む（宿クーポン調査 `exchange/to_muse/20261205_coupons.md`）→ 最初の投稿づくりへ
 - [ ] （任意）楽天APIのキーを環境設定に入れる（README「初期設定」）。ホテル情報の確認が楽になる
 
 ### Claude
@@ -150,6 +150,8 @@
 | `rules/voice.md` | 口調ルール（キャラクター・語尾・絵文字・使わない言葉） |
 | `docs/muse_workflow.md` | Claude Code・Muse・あなたの分担と投稿の流れ |
 | `prompts/muse/` | Muse への依頼文 |
-| `exchange/from_muse/` | Muse の返答の保存先 |
+| `MUSE.md` | Muse 向けの作業ルール（書いてよい場所など） |
+| `exchange/to_muse/` | Claude Code → Muse の依頼 |
+| `exchange/from_muse/` | Muse の結果の保存先 |
 | `assets/profile/` | プロフィールアイコン |
 | `README.md` | 仕組みの説明（自動化パイプラインはフェーズ3で使う） |

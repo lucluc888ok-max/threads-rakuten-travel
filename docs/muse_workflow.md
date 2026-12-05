@@ -5,35 +5,33 @@
 ## 1. 役割
 
 ```
- Claude Code（戦略・設計・検査）
-      │  依頼文を書く        ▲ 結果を取り込み、検査・記録・分析
-      ▼                      │
- リポジトリ（すべての記録の置き場）
-   prompts/muse/    … Muse への依頼文（Claude Code が作る）
-   exchange/from_muse/ … Muse の返答（そのまま保存）
-   docs/ … 分析・記録
-      │  依頼文をコピー      ▲ 返答を貼り付け
-      ▼                      │
- Muse（調査・データ収集・投稿文の清書／投稿）
+ Claude Code ──依頼を書く──▶ exchange/to_muse/YYYYMMDD_◯◯.md（status: 未着手）
+      ▲                                   │
+      │ pull して検査・記録                │ Muse が読んで作業
+      │                                   ▼
+ exchange/from_muse/YYYYMMDD_◯◯.md ◀──結果を書いて main にコミット── Muse
 ```
+Muse 向けのルールはリポジトリ直下の `MUSE.md`。
 
 | 担当 | やること | やらないこと |
 |---|---|---|
 | **Claude Code** | 戦略、週次の振り返り、Muse への依頼文づくり、返答の検査（規約・口調・数字）、記録と集計 | Threads・楽天の画面を直接見ること（できない） |
 | **Muse** | 楽天トラベルのクーポン・ホテル情報の調査、競合投稿の収集、Threads への投稿（できれば） | 戦略の判断、規約の最終判断 |
-| **あなた** | Muse と Claude Code の橋渡し、**投稿前の最終確認**、アフィリエイトリンクの発行、リンクの動作確認 | ― |
+| **あなた** | Muse と Claude Code への声かけ、**投稿前の最終確認**、アフィリエイトリンクの発行、リンクの動作確認 | ― |
 
-## 2. つなぎ方（当面）
+## 2. つなぎ方（2026-12-05 から：GitHub 経由）
 
-今わかっている範囲では、Muse は GitHub とつながらず、Claude Code も Muse を直接呼べない（連携先はメール・カレンダー・Instagram など）。
-そのため当面は**あなたがコピー＆ペーストで橋渡し**する。
+Muse は GitHub のこのリポジトリを読み書きできる（あなたが別のチャットで確認済み）。
 
-1. Claude Code が `prompts/muse/` の依頼文を、その日の条件で埋めてチャットに出す
-2. あなたがそれを Muse に貼る
-3. Muse の返答（決まった形式の表）を、Claude Code のチャットに貼る
-4. Claude Code が `exchange/from_muse/YYYYMMDD_◯◯.md` に保存 → 検査 → 記録・次の依頼へ
+1. Claude Code が `exchange/to_muse/YYYYMMDD_◯◯.md` に、条件を埋めた依頼を書いて push（`status: 未着手`）
+2. あなたが Muse に「**MUSE.md に従って、exchange/to_muse の未着手の依頼をやって**」と言う
+3. Muse が結果を `exchange/from_muse/` に書き、依頼の `status` を `完了` にして main にコミット
+4. あなたが Claude Code に「Muse 終わった」と言う → Claude Code が pull して検査・記録・次の依頼
 
-Muse が Google ドライブやメールに書き出せるとわかったら、橋渡しの手間を減らす方法を考える（手順 3 の自動化）。
+決めごと:
+- Muse が書くのは `exchange/` の中だけ。ほかのファイルは Claude Code が管理する（同時に書き換えてぶつかるのを防ぐ）
+- Claude Code は作業の前に必ず `main` を pull する
+- うまくいかないときは、従来どおりチャットにコピー＆ペーストでもよい
 
 ## 3. 守ること
 
