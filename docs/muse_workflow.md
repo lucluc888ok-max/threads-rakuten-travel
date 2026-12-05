@@ -11,7 +11,7 @@
       │                                   ▼
  exchange/from_muse/YYYYMMDD_◯◯.md ◀──結果を書いて main にコミット── Muse
 ```
-Muse 向けのルールはリポジトリ直下の `MUSE.md`。
+Muse 向けのルールはリポジトリ直下の `MUSE.md`。別プロジェクトでの Muse の実績と注意点は `docs/muse_capabilities.md`。
 
 | 担当 | やること | やらないこと |
 |---|---|---|
@@ -32,6 +32,14 @@ Muse は GitHub のこのリポジトリを読み書きできる（あなたが�
 - Muse が書くのは `exchange/` の中だけ。ほかのファイルは Claude Code が管理する（同時に書き換えてぶつかるのを防ぐ）
 - Claude Code は作業の前に必ず `main` を pull する
 - うまくいかないときは、従来どおりチャットにコピー＆ペーストでもよい
+
+### 定期の依頼（`status: 定期`）
+| ファイル | 内容 | 結果 |
+|---|---|---|
+| `exchange/to_muse/standing_threads_daily.md` | 毎日22:17ごろ、Threads を2語で検索して記録＋24時間後の再測定。日曜は型別の週次まとめ | `exchange/from_muse/threads_observation.md`、`weekly_YYYYMMDD.md` |
+
+- 定期のルールは依頼ファイル1つにだけ書き、Muse は毎回読み直す（別プロジェクトで、改訂を4か所に反映する手間が出たため）
+- 週次まとめが出たら、Claude Code が仮説の判定と取り方の改善を行い、依頼ファイルを直す
 
 ## 3. 守ること
 
