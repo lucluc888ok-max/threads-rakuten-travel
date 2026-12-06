@@ -87,6 +87,7 @@ Muse 自身の申告。実際に使って違ったら直す。
 |---|---|---|
 | `00_capability_check.md` | Muse でできることの確認 | `exchange/from_muse/YYYYMMDD_capability.md` |
 | `01_onboarding.md` | 新しい Muse の初期設定・引き継ぎ（12/6 に専用アカウントへ移行） | `exchange/from_muse/YYYYMMDD_onboarding.md` |
+| `15_precheck.md` | 投稿前の再確認（数字＋口コミのよい点・短所＋施設の特徴）。投稿の当日に毎回 | `exchange/from_muse/YYYYMMDD_precheck.md` |
 | `10_coupon_research.md` | 宿クーポン → 候補ホテルの一覧 | `exchange/from_muse/YYYYMMDD_coupons.md` |
 | `20_competitor_collect.md` | 競合投稿の収集 | `exchange/from_muse/YYYYMMDD_competitors.md` |
 | `30_post_stats.md` | 自分の投稿の表示数などの収集 | `exchange/from_muse/YYYYMMDD_stats.md` |
