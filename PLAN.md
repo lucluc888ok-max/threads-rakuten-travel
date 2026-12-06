@@ -161,6 +161,7 @@
 | `docs/rakuten_affiliate_rules.md` | 規約の原文確認メモ・マニュアルとの差分 |
 | `docs/market_research_tokyo23.md` | 市場調査（23区・報酬・時期・Threads） |
 | `docs/competitor_posts.md` | 競合投稿の分析 |
+| `docs/competitor_accounts.md` | 伸びているアカウントの分析（プロフィール・運用） |
 | `rules/threads_style.md` | 投稿文のルール |
 | `rules/voice.md` | 口調ルール（キャラクター・語尾・絵文字・使わない言葉） |
 | `docs/muse_workflow.md` | Claude Code・Muse・あなたの分担と投稿の流れ |
